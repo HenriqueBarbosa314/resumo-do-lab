@@ -1,0 +1,27 @@
+Aula: Configurando Recursos e Dimensionamentos em Máquinas Virtuais na Azure
+
+A configuração de recursos e o dimensionamento de máquinas virtuais (VMs) no Microsoft Azure são etapas cruciais para garantir desempenho, escalabilidade e otimização de custos. Durante a criação ou modificação de uma VM, é possível definir o tamanho da instância (SKU), que determina a quantidade de vCPU, memória RAM, armazenamento e capacidade de rede.
+
+A Azure oferece diferentes séries de VMs, cada uma voltada para cenários específicos, como:
+
+Série B (uso esporádico),
+
+Série D e E (uso geral e memória otimizada),
+
+Séries F, H, N (otimizadas para computação, HPC e gráficos).
+
+Além disso, é possível configurar:
+
+Discos gerenciados (HDD, SSD padrão ou premium),
+
+Interfaces de rede virtual (vNICs),
+
+Extensões de VM (para monitoramento, antivírus, etc.).
+
+O dimensionamento pode ser:
+
+Vertical (Scale-Up): alterando o tamanho da VM (ex: de D2s para D4s),
+
+Horizontal (Scale-Out): adicionando mais instâncias em um conjunto de escalabilidade (VM Scale Set).
+
+A escolha adequada depende da carga de trabalho, requisitos de desempenho e orçamento disponível. O uso de ferramentas como o Azure Advisor e o Azure Monitor ajuda a ajustar os recursos conforme a demanda, promovendo eficiência operacional e controle de custos.
